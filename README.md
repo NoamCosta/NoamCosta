@@ -71,4 +71,4 @@ Atuação em Backoffice e sistemas corporativos, com foco em TOTVS RM, consultas
 <img src="assets/footer.svg" width="100%" alt="Build, integrate, optimize" />
 
 
-![snake gif](https://github.com/YOUR_USERNAME/YOUR_USERNAME/blob/output/github-snake-dark.svg)
+![snake gif](https://github.com/NoamCosta/NoamCosta/blob/output/github-snake-dark.svg)
