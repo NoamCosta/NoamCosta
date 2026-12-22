@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="MR A — Technology" />
+  <img src="assets/banner.svg" width="100%" alt="Noam Costa — Technology" />
 
   ![Backoffice](https://img.shields.io/badge/Backoffice-0A192F?style=for-the-badge)
   ![TOTVS RM](https://img.shields.io/badge/TOTVS_RM-1D4ED8?style=for-the-badge)
