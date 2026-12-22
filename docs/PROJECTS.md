@@ -7,4 +7,3 @@
 | Integrações RM | REST e dados | A informar | A confirmar |
 | Observabilidade | Métricas e logs | A informar | A confirmar |
 
-Publique apenas informações autorizadas, sem dados corporativos sensíveis.
