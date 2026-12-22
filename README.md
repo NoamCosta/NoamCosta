@@ -25,7 +25,7 @@ Atuação em Backoffice e sistemas corporativos, com foco em TOTVS RM, consultas
 ![Power Automate](https://img.shields.io/badge/Power_Automate-0A192F?style=for-the-badge)
 ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-1D4ED8?style=for-the-badge)
 
-**Stack de projetos e estudos — revise conforme seu domínio real**
+**Stack de projetos e estudos**
 
 <img src="https://skillicons.dev/icons?i=java,spring,python,ts,react,postgres,docker,git,github,linux,grafana&theme=dark&perline=6" alt="Tecnologias de projetos e estudos" />
 
