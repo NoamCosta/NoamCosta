@@ -33,8 +33,6 @@ Atuação em Backoffice e sistemas corporativos, com foco em TOTVS RM, consultas
 
 | Projeto | Escopo |
 | --- | --- |
-| Gestão de Contratos | Vigências, medições e aditivos |
-| Requisição e Almoxarifado | Estoque, inventário e atendimento |
 | Integrações RM | APIs REST e sincronização de dados |
 | Observabilidade | Monitoramento e métricas |
 
