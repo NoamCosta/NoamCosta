@@ -51,7 +51,6 @@ Atuação em Backoffice e sistemas corporativos, com foco em TOTVS RM, consultas
 ## 05 / GitHub Analytics
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=NoamCosta&show_icons=true&bg_color=060D1B&title_color=38BDF8&text_color=E0F2FE&icon_color=7DD3FC&border_color=1D4ED8" alt="Estatísticas GitHub" />
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoamCosta&layout=compact&bg_color=060D1B&title_color=38BDF8&text_color=E0F2FE&border_color=1D4ED8" alt="Linguagens" />
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=NoamCosta&bg_color=060D1B&color=7DD3FC&line=38BDF8&point=E0F2FE&hide_border=true" alt="Atividade" />
 </div>
